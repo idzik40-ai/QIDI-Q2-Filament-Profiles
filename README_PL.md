@@ -113,6 +113,46 @@ SUNLU ma 40 profili w bibliotece. Poniższa tabela obejmuje 33 dodane pozycje. T
 - **PLA+, PLA+ 2.0 oraz High Speed PLA+ 2.0.** Pliki są przypisane do osobnych nazw handlowych. Zwykłe PLA+ i PLA+ 2.0 mają identyczne parametry druku w tabeli SUNLU.
 - **Pominięte.** PEEK wymaga 390–420°C, podczas gdy Q2 ma limit 370°C. PCL drukuje się w 75–85°C, a standardowego trybu podawania i druku Q2 w tym zakresie nie potwierdzono.
 
+## Rozszerzenie Spectrum
+
+Katalog Spectrum obejmuje 33 profile, w tym serię The Filament. Poniżej podano ustawienia 28 dodanych profili dla teksturowanej PEI. Pierwsza temperatura w parze dotyczy pierwszej warstwy. Limit przepływu ma jednostkę mm³/s i jest wartością startową.
+
+| Profil Spectrum | Dysza °C | Stół °C | Komora °C | Limit | Źródło i uwagi |
+| --- | --- | --- | ---: | ---: | --- |
+| [GreenyPro](Spectrum/Spectrum-GreenyPro-Q2-0.4.qdsflmt) | 215 / 210 | 45 / 45 | 0 | 9 | [Dane Spectrum](https://spectrumfilaments.com/wp-content/uploads/2023/10/en_tds_spectrum_greeny_pro.pdf). |
+| [HIPS-X](Spectrum/Spectrum-HIPS-X-Q2-0.4.qdsflmt) | 245 / 240 | 95 / 90 | 45 | 8 | [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+| [PA12 CF15](Spectrum/Spectrum-PA12-CF15-Q2-0.4.qdsflmt) | 275 / 270 | 95 / 90 | 45 | 5 | Dysza odporna na ścieranie, suchy zasobnik zewnętrzny. Jeśli wilgotny: 80°C przez co najmniej 6 h. [Dane Spectrum](https://www.spectrumfilaments.com/wp-content/uploads/2024/11/en_tds_spectrum_pa12_cf15.pdf). |
+| [PA6 Low Warp](Spectrum/Spectrum-PA6-Low-Warp-Q2-0.4.qdsflmt) | 270 / 265 | 100 / 95 | 50 | 4.5 | Suchy zasobnik zewnętrzny. Jeśli wilgotny: 60°C przez co najmniej 12 h według TDS. [Dane Spectrum](https://spectrumfilaments.com/wp-content/uploads/2021/09/en_tds_spectrum_pa6_low_warp.pdf). |
+| [PCTG Premium](Spectrum/Spectrum-PCTG-Premium-Q2-0.4.qdsflmt) | 260 / 255 | 85 / 80 | 0 | 9 | [Dane Spectrum](https://www.spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_pctg.pdf). |
+| [PET-G Glitter](Spectrum/Spectrum-PET-G-Glitter-Q2-0.4.qdsflmt) | 245 / 240 | 75 / 70 | 0 | 8 | [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+| [PET-G Glow in the Dark](Spectrum/Spectrum-PET-G-Glow-in-the-Dark-Q2-0.4.qdsflmt) | 245 / 240 | 75 / 70 | 0 | 8.5 | Dysza odporna na ścieranie. [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+| [PET-G HT100](Spectrum/Spectrum-PET-G-HT100-Q2-0.4.qdsflmt) | 265 / 260 | 100 / 100 | 40 | 8 | 100°C na stole jest wspólne dla katalogu i strony produktu. Susz materiał przed drukiem. [Dane Spectrum](https://spectrumfilaments.com/filament/pet-g-ht100/). |
+| [PETG MATT](Spectrum/Spectrum-PETG-MATT-Q2-0.4.qdsflmt) | 245 / 240 | 75 / 75 | 0 | 6 | [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+| [PETG Premium High Speed](Spectrum/Spectrum-PETG-Premium-High-Speed-Q2-0.4.qdsflmt) | 250 / 245 | 75 / 70 | 0 | 13 | Jeśli wilgotny: 60°C przez co najmniej 4 h. Limit startowy 13 mm³/s. [Dane Spectrum](https://spectrumfilaments.com/wp-content/uploads/2024/11/en_tds_spectrum_petg_premium_high_speed.pdf). |
+| [PETG V0](Spectrum/Spectrum-PETG-V0-Q2-0.4.qdsflmt) | 245 / 240 | 75 / 70 | 0 | 6 | [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+| [PLA Glitter](Spectrum/Spectrum-PLA-Glitter-Q2-0.4.qdsflmt) | 210 / 205 | 45 / 45 | 0 | 8 | Producent dopuszcza dyszę od 0,4 mm. [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+| [PLA Glow in the Dark](Spectrum/Spectrum-PLA-Glow-in-the-Dark-Q2-0.4.qdsflmt) | 215 / 210 | 45 / 45 | 0 | 8 | Dysza odporna na ścieranie. [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+| [PLA MATT](Spectrum/Spectrum-PLA-MATT-Q2-0.4.qdsflmt) | 215 / 210 | 45 / 45 | 0 | 9 | [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+| [PLA Pro](Spectrum/Spectrum-PLA-Pro-Q2-0.4.qdsflmt) | 215 / 210 | 45 / 45 | 0 | 10 | [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+| [PLA SILK](Spectrum/Spectrum-PLA-SILK-Q2-0.4.qdsflmt) | 225 / 220 | 55 / 50 | 0 | 8 | [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+| [PLA Stone Age](Spectrum/Spectrum-PLA-Stone-Age-Q2-0.4.qdsflmt) | 210 / 205 | 45 / 45 | 0 | 7 | [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+| [PLA Thermoactive](Spectrum/Spectrum-PLA-Thermoactive-Q2-0.4.qdsflmt) | 210 / 205 | 45 / 45 | 0 | 9 | [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+| [S-Flex 85A](Spectrum/Spectrum-S-Flex-85A-Q2-0.4.qdsflmt) | 225 / 220 | 55 / 55 | 0 | 2.2 | Podawanie zewnętrzne, krótki tor filamentu. [Dane Spectrum](https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_sflex_85a.pdf). |
+| [S-Flex 90A](Spectrum/Spectrum-S-Flex-90A-Q2-0.4.qdsflmt) | 225 / 220 | 55 / 55 | 0 | 3 | Podawanie zewnętrzne. [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+| [S-Flex 98A](Spectrum/Spectrum-S-Flex-98A-Q2-0.4.qdsflmt) | 225 / 225 | 60 / 55 | 0 | 4 | Podawanie zewnętrzne. Gęstość według katalogu 2025. [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+| [The Filament ASA](Spectrum/Spectrum-The-Filament-ASA-Q2-0.4.qdsflmt) | 250 / 245 | 95 / 90 | 50 | 9 | [Dane Spectrum](https://www.spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_asa.pdf). |
+| [The Filament PETG Lite](Spectrum/Spectrum-The-Filament-PETG-Lite-Q2-0.4.qdsflmt) | 245 / 240 | 60 / 60 | 0 | 9 | 60°C na stole według TDS. Osobna seria względem PET-G Premium. [Dane Spectrum](https://shop.spectrumfilaments.com/data/include/cms/download/tds/EN_TDS_The_Filament_PETG_Lite.pdf?v=1756980721386). |
+| [The Filament PLA Lite](Spectrum/Spectrum-The-Filament-PLA-Lite-Q2-0.4.qdsflmt) | 210 / 205 | 50 / 45 | 0 | 9 | [Dane Spectrum](https://shop.spectrumfilaments.com/data/include/cms/download/tds/EN_TDS_The_Filament_PLA_Lite.pdf?v=1756980721386). |
+| [WOOD](Spectrum/Spectrum-WOOD-Q2-0.4.qdsflmt) | 200 / 195 | 45 / 45 | 0 | 4.5 | Zakres wspólny karty produktu i tabeli porównawczej. Producent dopuszcza 0,4 mm. [Dane Spectrum](https://spectrumfilaments.com/en/filament/wood/). |
+| [rPETG](Spectrum/Spectrum-rPETG-Q2-0.4.qdsflmt) | 245 / 240 | 75 / 70 | 0 | 9 | [Dane Spectrum](https://spectrumfilaments.com/wp-content/uploads/2024/11/spectrum-portfolio-2025-en.pdf). |
+| [rPLA](Spectrum/Spectrum-rPLA-Q2-0.4.qdsflmt) | 210 / 205 | 50 / 45 | 0 | 8 | [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+| [smart ABS](Spectrum/Spectrum-smart-ABS-Q2-0.4.qdsflmt) | 250 / 245 | 100 / 100 | 50 | 8.5 | [Dane Spectrum](https://spectrumfilaments.com/en/material-comparison/). |
+
+- **The Filament PETG Lite** i **PET-G Premium** mają osobne profile. Karta PETG Lite podaje 60°C na stole i nawiew 75–100% po pierwszych warstwach.
+- **S-Flex 85A, 90A i 98A** podawaj z zewnętrznej szpuli. Limity przepływu wynoszą odpowiednio 2,2, 3 i 4 mm³/s.
+- **PA6 Low Warp i PA12 CF15** podawaj z suchego zewnętrznego zasobnika. Wartości komory są punktami startowymi z uwzględnieniem możliwości Q2. Dla PA12 CF15 użyj dyszy odpornej na ścieranie.
+- **PLA Carbon i PET-G Carbon** pozostają poza zestawem 0,4 mm, ponieważ producent zaleca większą średnicę. Karta PA6 CF15 podaje minimum 0,50 mm. PC 275 odłożono, ponieważ jego TDS opracowano na dyszy 0,5 mm i dopuszcza stół do 130°C, podczas gdy Q2 osiąga 120°C. [PLA Carbon](https://spectrumfilaments.com/en/filament/pla-carbon/) · [PET-G Carbon](https://spectrumfilaments.com/en/filament/pet-g-carbon/) · [PA6 CF15](https://spectrumfilaments.com/wp-content/uploads/2021/09/spectrum_pa6_cf15.pdf) · [PC 275](https://spectrumfilaments.com/wp-content/uploads/2023/10/en_tds_spectrum_pc_275.pdf).
+
 ## Weryfikacja i kalibracja
 
 Sprawdzono strukturę archiwów, ścieżki w manifestach, unikalność nazw i identyfikatorów oraz dziedziczenie ustawień z fabrycznych profili Q2. Porównano temperatury z dokumentacją materiałów. Profile nie przeszły testu importu w aplikacji ani fizycznego wydruku. Flow Ratio, Pressure Advance i retrakcja są wartościami odziedziczonymi z baz QIDI. Limity przepływu są zachowawczymi wartościami startowymi do indywidualnej kalibracji.
