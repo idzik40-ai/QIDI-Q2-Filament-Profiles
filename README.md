@@ -12,9 +12,9 @@ Quality-oriented starting profiles for **QIDI Q2 and Q2 Combo, 0.4 mm nozzle, 1.
 
 | Manufacturer | Profiles | Material documentation |
 | --- | --- | --- |
-| [Fiberlogy](Fiberlogy/) | Easy PETG, Easy PLA, Easy PLA White, ASA, Easy ABS, PCTG, FiberFlex 40D, Nylon PA12, Nylon PA12+CF15, Nylon PA12+GF15 | [Easy PETG](https://fiberlogy.com/filamenty/petg/easy-petg/), [Easy PLA](https://fiberlogy.com/en/filaments/pla-en/easy-pla-en/) |
+| [Fiberlogy](Fiberlogy/) | 29 profiles for PLA, PETG, PCTG, ABS, ASA, PA, flexible and soluble-support materials | [Settings and downloads](README_PL.md#rozszerzenie-fiberlogy) |
 | [SUNLU](SUNLU/) | 40 profiles covering PLA, PETG, ABS, ASA, TPU, PP, nylon, PC and support materials | [SUNLU comparison](https://www.sunlu.com/wiki/fdm-performance-comparison) · [Settings and downloads](README_PL.md#rozszerzenie-sunlu) |
-| [Prof. LAB](Prof-LAB/) | TPU 95A Gray, PETG Black, PETG Matte Black, PLA Matte, ABS+ Black | [Product data](https://professionallab.cz/pl/products/prof-lab-tpu-gray-seda-1-kg) |
+| [Prof. LAB](Prof-LAB/) | 17 profiles for PLA, PETG, ABS+, ASA, TPU and PA12 | [Settings and downloads](README_PL.md#rozszerzenie-prof-lab) |
 | [Spectrum](Spectrum/) | 33 profiles covering The Filament Lite, PLA, PETG, PCTG, ABS, ASA, HIPS, S-Flex and nylon | [Spectrum comparison](https://spectrumfilaments.com/en/material-comparison/) · [Settings and downloads](README_PL.md#rozszerzenie-spectrum) |
 | [ROSA3D](ROSA3D/) | PETG Standard, PETG Standard HS, PCTG, PLA Starter | [TDS](https://rosa3d.pl/wp-content/uploads/2019/11/TDS-PET-G-Standard-EN.pdf) |
 | [Devil Design](Devil-Design/) | PETG, PA12 Natural, PLA, ABS+, ASA, TPU 55D | [Product card](https://devildesign.pl/download/PET-G_-_product_card.pdf) |

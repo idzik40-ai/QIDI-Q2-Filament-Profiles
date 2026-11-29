@@ -153,6 +153,58 @@ Katalog Spectrum obejmuje 33 profile, w tym serię The Filament. Poniżej podano
 - **PA6 Low Warp i PA12 CF15** podawaj z suchego zewnętrznego zasobnika. Wartości komory są punktami startowymi z uwzględnieniem możliwości Q2. Dla PA12 CF15 użyj dyszy odpornej na ścieranie.
 - **PLA Carbon i PET-G Carbon** pozostają poza zestawem 0,4 mm, ponieważ producent zaleca większą średnicę. Karta PA6 CF15 podaje minimum 0,50 mm. PC 275 odłożono, ponieważ jego TDS opracowano na dyszy 0,5 mm i dopuszcza stół do 130°C, podczas gdy Q2 osiąga 120°C. [PLA Carbon](https://spectrumfilaments.com/en/filament/pla-carbon/) · [PET-G Carbon](https://spectrumfilaments.com/en/filament/pet-g-carbon/) · [PA6 CF15](https://spectrumfilaments.com/wp-content/uploads/2021/09/spectrum_pa6_cf15.pdf) · [PC 275](https://spectrumfilaments.com/wp-content/uploads/2023/10/en_tds_spectrum_pc_275.pdf).
 
+## Rozszerzenie Fiberlogy
+
+Fiberlogy ma 29 profili w bibliotece. Poniżej podano ustawienia 19 nowych pozycji. Pierwsza wartość w parze dotyczy pierwszej warstwy. Temperatury stołu dotyczą teksturowanej PEI z przygotowaniem powierzchni wskazanym w uwagach. Przepływ w mm³/s jest ustawieniem startowym.
+
+| Profil | Dysza °C | Stół °C | Komora °C | Limit | Źródło i uwagi |
+| --- | --- | --- | ---: | ---: | --- |
+| [Fiberlogy ABS+GF](Fiberlogy/Fiberlogy-ABS%2BGF-Q2-0.4.qdsflmt) | 280 / 275 | 90 / 90 | 55 | 8 | Suszenie 60°C przez 4 h. Dysza odporna na ścieranie. [Dane materiału](https://fiberlogy.com/product/filament-absgf/). |
+| [Fiberlogy ABS Plus](Fiberlogy/Fiberlogy-ABS-Plus-Q2-0.4.qdsflmt) | 260 / 255 | 100 / 100 | 55 | 9 | Suszenie 60°C przez 4 h. [Dane materiału](https://fiberlogy.com/product/filament-abs-plus/). |
+| [Fiberlogy BVOH](Fiberlogy/Fiberlogy-BVOH-Q2-0.4.qdsflmt) | 210 / 205 | 60 / 60 | 0 | 3 | Materiał podporowy rozpuszczalny w wodzie. Suszenie 50°C przez 4 h. [Dane materiału](https://fiberlogy.com/filamenty/support/bvoh/). |
+| [Fiberlogy CPE HT](Fiberlogy/Fiberlogy-CPE-HT-Q2-0.4.qdsflmt) | 275 / 270 | 120 / 120 | 0 | 7 | 120°C na stole to górny limit Q2. Karta produktu podaje suszenie 80°C przez 4 h. [Dane materiału](https://fiberlogy.com/en/filaments/cpe-en/cpe-ht-en/). |
+| [Fiberlogy FiberFlex 30D](Fiberlogy/Fiberlogy-FiberFlex-30D-Q2-0.4.qdsflmt) | 215 / 210 | 70 / 70 | 0 | 2.5 | Suszenie 60°C przez 4 h. Podawanie zewnętrzne, klej na PEI. W procesie ustaw prędkości druku poniżej 35 mm/s. [Dane materiału](https://fiberlogy.com/en/filaments/flex-en/fiberflex-30d-en/). |
+| [Fiberlogy FiberSatin](Fiberlogy/Fiberlogy-FiberSatin-Q2-0.4.qdsflmt) | 215 / 210 | 60 / 60 | 0 | 9 | Suszenie 40°C przez 4 h. Na PEI zastosuj warstwę rozdzielającą zgodną z zaleceniami producenta. [Dane materiału](https://fiberlogy.com/filamenty/pla/pla-fibersatin/). |
+| [Fiberlogy FiberSilk](Fiberlogy/Fiberlogy-FiberSilk-Q2-0.4.qdsflmt) | 225 / 220 | 60 / 60 | 0 | 7.5 | Suszenie 40°C przez 4 h. [Dane materiału](https://fiberlogy.com/filamenty/pla/pla-fibersilk/). |
+| [Fiberlogy FiberWORKS PETG](Fiberlogy/Fiberlogy-FiberWORKS-PETG-Q2-0.4.qdsflmt) | 250 / 245 | 70 / 70 | 0 | 9 | Suszenie 60°C przez 4 h. [Dane materiału](https://fiberlogy.com/en/filaments/fiberworks/fiberworks-petg/). |
+| [Fiberlogy FiberWORKS PLA](Fiberlogy/Fiberlogy-FiberWORKS-PLA-Q2-0.4.qdsflmt) | 215 / 210 | 60 / 60 | 0 | 10 | Suszenie 50°C przez 4 h. [Dane materiału](https://fiberlogy.com/filamenty/fiberworks/fiberworks-pla/). |
+| [Fiberlogy FiberWood](Fiberlogy/Fiberlogy-FiberWood-Q2-0.4.qdsflmt) | 200 / 195 | 60 / 60 | 0 | 4.5 | Wspólny zakres temperatur dyszy z TDS i karty produktu. Suszenie 50°C przez 6 h. Dysza odporna na ścieranie. [Dane materiału](https://fiberlogy.com/product/filament-pla-fiberwood/). |
+| [Fiberlogy HD PLA](Fiberlogy/Fiberlogy-HD-PLA-Q2-0.4.qdsflmt) | 215 / 210 | 60 / 60 | 0 | 9 | Wygrzewanie gotowego wydruku jest odrębnym etapem. [Dane materiału](https://fiberlogy.com/wp-content/uploads/2017/03/Instrukcja-wygrzewania-HD-PLA-Fiberlogy.pdf). |
+| [Fiberlogy HIPS](Fiberlogy/Fiberlogy-HIPS-Q2-0.4.qdsflmt) | 240 / 235 | 100 / 100 | 45 | 7.5 | Suszenie 60°C przez 4 h. [Dane materiału](https://fiberlogy.com/filamenty/hips/hips-hips/). |
+| [Fiberlogy MattFlex 40D](Fiberlogy/Fiberlogy-MattFlex-40D-Q2-0.4.qdsflmt) | 225 / 220 | 70 / 70 | 0 | 3 | Suszenie 50°C przez 4 h. Podawanie zewnętrzne, klej na PEI. [Dane materiału](https://fiberlogy.com/filamenty/flex/mattflex-40d/). |
+| [Fiberlogy PCTG+CF](Fiberlogy/Fiberlogy-PCTG%2BCF-Q2-0.4.qdsflmt) | 265 / 260 | 100 / 100 | 0 | 7 | Suszenie 60°C przez 4 h. Dysza odporna na ścieranie. [Dane materiału](https://fiberlogy.com/product/filament-pctgcf/). |
+| [Fiberlogy PCTG+GF](Fiberlogy/Fiberlogy-PCTG%2BGF-Q2-0.4.qdsflmt) | 265 / 260 | 100 / 100 | 0 | 6.5 | Suszenie 60°C przez 4 h. Dysza odporna na ścieranie. [Dane materiału](https://fiberlogy.com/filamenty/pctg/pctggf/). |
+| [Fiberlogy PETG+CF](Fiberlogy/Fiberlogy-PETG%2BCF-Q2-0.4.qdsflmt) | 250 / 245 | 90 / 90 | 0 | 7 | Suszenie 60°C przez 4 h. Dysza odporna na ścieranie. [Dane materiału](https://fiberlogy.com/product/filament-petgcf/). |
+| [Fiberlogy PLA Impact](Fiberlogy/Fiberlogy-PLA-Impact-Q2-0.4.qdsflmt) | 230 / 225 | 60 / 60 | 0 | 9 | Suszenie 50°C przez 4 h. [Dane materiału](https://fiberlogy.com/product/filament-pla-impact/). |
+| [Fiberlogy PP](Fiberlogy/Fiberlogy-PP-Q2-0.4.qdsflmt) | 240 / 235 | 0 / 0 | 0 | 5 | Profil dla zgodnej powierzchni PP lub taśmy PP, zgodnie z kartą produktu. 0°C wyłącza grzanie stołu. Suszenie 50°C przez 4 h. [Dane materiału](https://fiberlogy.com/filamenty/pp/pp-pp/). |
+| [Fiberlogy PVB FiberSmooth](Fiberlogy/Fiberlogy-PVB-FiberSmooth-Q2-0.4.qdsflmt) | 225 / 220 | 75 / 75 | 0 | 7 | Suszenie 40°C przez 4 h. [Dane materiału](https://fiberlogy.com/product/filament-pvb-fibersmooth-s2/). |
+
+- **PEI 9085** wymaga stołu 160°C i komory powyżej 80°C. Limity Q2 to 120°C i 65°C. [Fiberlogy PEI 9085](https://fiberlogy.com/filamenty/pei/pei-9085/) · [Specyfikacja Q2](https://qidi3d.com/products/qidi-q2).
+- **Easy PLA Aurora** pozostaje poza zakresem dyszy 0,4 mm. **PETG+GF** ma wzmiankę w FAQ, lecz brakuje karty konkretnego materiału z parametrami druku. W zestawie jest osobny profil dla udokumentowanego **PCTG+GF**.
+- Przy **FiberWood** zestawiono [nowszy TDS](https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_FIBERWOOD_TDS.pdf) i stronę produktu. TDS dokumentuje próbkę z dyszy 0,4 mm. Dla **FiberFlex 30D** przyjęto 70°C na stole z bieżącej strony producenta, która różni się od starszego TDS.
+
+## Rozszerzenie Prof. LAB
+
+Prof. LAB ma 17 profili w bibliotece. Poniżej podano ustawienia 12 nowych pozycji. Pierwsza wartość w parze dotyczy pierwszej warstwy. Temperatury stołu dotyczą teksturowanej PEI z przygotowaniem powierzchni wskazanym w uwagach. Przepływ w mm³/s jest ustawieniem startowym.
+
+| Profil | Dysza °C | Stół °C | Komora °C | Limit | Źródło i uwagi |
+| --- | --- | --- | ---: | ---: | --- |
+| [Prof. LAB ASA](Prof-LAB/Prof.-LAB-ASA-Q2-0.4.qdsflmt) | 250 / 250 | 105 / 100 | 55 | 7 | [Dane materiału](https://professionallab.cz/en/products/prof-lab-asa-white-bila-1-kg). |
+| [Prof. LAB HS-PLA](Prof-LAB/Prof.-LAB-HS-PLA-Q2-0.4.qdsflmt) | 215 / 215 | 60 / 55 | 0 | 9 | Limit odpowiada ok. 100 mm/s dla linii 0,45 mm i warstwy 0,20 mm. [Dane materiału](https://www.professionallab.cz/en/products/prof-lab-pla-hyper-gray-1-kg). |
+| [Prof. LAB PA12+CF15 Black](Prof-LAB/Prof.-LAB-PA12%2BCF15-Black-Q2-0.4.qdsflmt) | 270 / 265 | 100 / 95 | 45 | 5 | Dysza odporna na ścieranie, suchy zasobnik zewnętrzny. Zalecane suszenie 80–90°C przez około 4 h. [Dane materiału](https://professionallab.cz/pl/products/nylon-pa12cf15-cerny-karbonovy-filament-professional-lab). |
+| [Prof. LAB PA12 Black](Prof-LAB/Prof.-LAB-PA12-Black-Q2-0.4.qdsflmt) | 265 / 260 | 100 / 95 | 45 | 4.5 | Suchy zasobnik zewnętrzny. Sprzedawca zaleca suszenie przed długim drukiem bez podania konkretnego cyklu. [Dane materiału](https://professionallab.cz/en/products/professional-lab-pa12-black-cerna-1-kg). |
+| [Prof. LAB PETG CF Black](Prof-LAB/Prof.-LAB-PETG-CF-Black-Q2-0.4.qdsflmt) | 260 / 255 | 90 / 85 | 0 | 5.4 | Dysza odporna na ścieranie. [Dane materiału](https://www.professionallab.cz/en/products/professional-lab-petg-cf-black-1kg). |
+| [Prof. LAB PETG Transparent](Prof-LAB/Prof.-LAB-PETG-Transparent-Q2-0.4.qdsflmt) | 240 / 235 | 75 / 70 | 0 | 7 | [Dane materiału](https://professionallab.cz/products/prof-lab-petg-transparent-pruhledna-1-kg). |
+| [Prof. LAB PLA+](Prof-LAB/Prof.-LAB-PLA%2B-Q2-0.4.qdsflmt) | 215 / 210 | 60 / 55 | 0 | 6.3 | Limit przepływu dostosowany do prędkości 30–70 mm/s wskazanej w TDS PLA+. [Dane materiału](https://professionallab.cz/en/products/prof-lab-pla-plus-black-cerna-1-kg). |
+| [Prof. LAB PLA Basic](Prof-LAB/Prof.-LAB-PLA-Basic-Q2-0.4.qdsflmt) | 210 / 205 | 60 / 55 | 0 | 6.3 | Limit przepływu dostosowany do prędkości 30–70 mm/s wskazanej w TDS PLA. [Dane materiału](https://professionallab.cz/en/products/prof-lab-pla-basic-1-kg). |
+| [Prof. LAB PLA Meta](Prof-LAB/Prof.-LAB-PLA-Meta-Q2-0.4.qdsflmt) | 210 / 205 | 55 / 55 | 0 | 8 | [Dane materiału](https://professionallab.cz/en/products/prof-lab-pla-meta-meta-yellow-metalicka-zluta-1-kg). |
+| [Prof. LAB PLA Pastel Yellow](Prof-LAB/Prof.-LAB-PLA-Pastel-Yellow-Q2-0.4.qdsflmt) | 205 / 200 | 55 / 50 | 0 | 7 | Udokumentowany wariant Pastel Yellow. [Dane materiału](https://professionallab.cz/en/products/professional-lab-pla-pastel-yellow-zluta-1-kg). |
+| [Prof. LAB PLA Silk](Prof-LAB/Prof.-LAB-PLA-Silk-Q2-0.4.qdsflmt) | 220 / 215 | 60 / 55 | 0 | 7 | Zachowawczy przepływ dla równomiernego połysku. [Dane materiału](https://www.professionallab.cz/en/products/prof-lab-pla-silk-black-1-kg). |
+| [Prof. LAB PLA Wood](Prof-LAB/Prof.-LAB-PLA-Wood-Q2-0.4.qdsflmt) | 210 / 205 | 60 / 55 | 0 | 5 | Konserwatywny przepływ. Opis produktu nie określa minimalnej średnicy dyszy. [Dane materiału](https://professionallab.cz/en/products/prof-lab-pla-basic-wood-drevo-1-kg). |
+
+- Dla PLA Basic i PLA+ wykorzystano także [TDS PLA](https://c.cdnmp.net/712781591/content/Profesional%20Lab%20TDS_PLA.pdf) i [TDS PLA+](https://rpishop.cz/wp-content/uploads/2025/06/LAB001_4.pdf). Limity przepływu odnoszą się do przykładowej linii 0,45 mm i warstwy 0,20 mm.
+- Dla PA12, PA12+CF15, ASA i PETG CF wykorzystano karty konkretnych produktów. Temperatury komory i przepływ są wartościami startowymi dla Q2. Brakujące wartości statystyczne, takie jak gęstość, dziedziczą profil fabryczny.
+
 ## Weryfikacja i kalibracja
 
 Sprawdzono strukturę archiwów, ścieżki w manifestach, unikalność nazw i identyfikatorów oraz dziedziczenie ustawień z fabrycznych profili Q2. Porównano temperatury z dokumentacją materiałów. Profile nie przeszły testu importu w aplikacji ani fizycznego wydruku. Flow Ratio, Pressure Advance i retrakcja są wartościami odziedziczonymi z baz QIDI. Limity przepływu są zachowawczymi wartościami startowymi do indywidualnej kalibracji.
