@@ -25,11 +25,19 @@ Temperatury w °C. Pierwsza wartość oznacza pierwszą warstwę. Limit to ustaw
 | [Spectrum PETG Premium](Spectrum/) | 245 / 240 | 75 / 75 | 10 | [TDS](https://spectrumfilaments.com/wp-content/uploads/2022/06/pl_tds_spectrum_petg_premium.pdf). Limit odpowiada w przybliżeniu 111 mm/s przy linii 0,45 mm i warstwie 0,20 mm. |
 | [ROSA3D PETG Standard](ROSA3D/) | 240 / 235 | 75 / 70 | 9 | [TDS](https://rosa3d.pl/wp-content/uploads/2019/11/TDS-PET-G-Standard-EN.pdf). Suszenie 60°C przez 4 h. Profil dotyczy Standard. Producent publikuje osobne [profile Bambu dla Standard HS](https://www.rosa3d.pl/en/filament-profiles). |
 | [Devil Design PETG](Devil-Design/) | 240 / 235 | 80 / 75 | 9 | [Karta producenta](https://devildesign.pl/download/PET-G_-_karta_produktu.pdf). Umiarkowany nawiew modelu, wyższy na nawisach. |
+| [SUNLU ABS](SUNLU/) | 260 / 260 | 100 / 100 | 9 | [SUNLU ABS, w tym Sunny Orange](https://www.sunlu.com/products/abs-3d-printing-filament). Komora 55°C, nawiew modelu wyłączony. |
+| [Prof. LAB PETG Black](Prof-LAB/) | 240 / 235 | 80 / 75 | 6 | [Dane dla czarnego PETG](https://professionallab.cz/en/products/prof-lab-petg-black-cerna-1-kg) · [TDS](https://filamentor.pl/cdn/shop/files/PETG_ProfLab.pdf?v=12181548981137746923). Zwykłe czarne PETG. 80°C na pierwszej warstwie pokrywa się z zaleceniami obu źródeł. |
+| [Devil Design PA12 Natural](Devil-Design/) | 260 / 260 | 105 / 105 | 4 | [Karta PA12, obejmuje SOLO 0,33 kg](https://devildesign.com/download/PA12_-_product_card.pdf). Komora startowo 45°C. Podawanie z suchego zewnętrznego zasobnika. |
+| [Fiberlogy Nylon PA12](Fiberlogy/) | 265 / 265 | 110 / 110 | 4 | [Fiberlogy Nylon PA12](https://fiberlogy.com/filamenty/nylon/nylon-pa12/). Komora startowo 45°C, suszenie 70°C / 4 h. Podawanie z suchego zewnętrznego zasobnika. |
+| [Fiberlogy ASA](Fiberlogy/) | 265 / 260 | 110 / 110 | 9 | [Fiberlogy ASA](https://fiberlogy.com/filamenty/asa/asa-asa/). Komora 55°C, nawiew do 25%, suszenie 80°C / 4 h według producenta. |
+| [SUNLU PETG 2.0](SUNLU/) | 240 / 240 | 80 / 75 | 9 | [SUNLU PETG 2.0](https://www.sunlu.com/products/petg-2.0). Ustawienia dla odmiany 2.0. |
+
+Dla PA12 użyj na teksturowanej PEI warstwy kleju do poliamidu. 45°C w komorze oraz 4 mm³/s to ustawienia startowe dla Q2. Profile PA12 dziedziczą ustawienia ekstrudowania z QIDI UltraPA, zmieniają typ na `PA` i wyłączają grzanie QIDI Box. Devil Design zaleca suszenie PA12 bez podania temperatury i czasu na karcie produktu. Dla Prof. LAB PETG Black pozostawiono retrakcję QIDI, ponieważ karta rodziny PETG podaje 7 mm bez wskazania konstrukcji ekstrudera.
 
 ## Weryfikacja i kalibracja
 
 Sprawdzono strukturę archiwów, ścieżki w manifestach, unikalność nazw i identyfikatorów oraz dziedziczenie ustawień z fabrycznych profili Q2. Porównano temperatury z dokumentacją materiałów. Profile nie przeszły testu importu w aplikacji ani fizycznego wydruku. Flow Ratio, Pressure Advance i retrakcja są wartościami odziedziczonymi z baz QIDI. Limity przepływu są zachowawczymi wartościami startowymi do indywidualnej kalibracji.
 
-Aktywne grzanie komory jest wyłączone w tych profilach. Polar Cooler ustawiasz z poziomu drukarki lub opcji wysyłania w QIDI Studio. Temperatury innych powierzchni niż fabryczne teksturowane PEI pochodzą z profili bazowych. Zgodność z QIDI Box zależy także od szpuli i toru podawania. Sprawdź [specyfikację QIDI Box](https://qidi3d.com/products/qidi-box) przed użyciem.
+Grzanie komory jest aktywne w profilach ABS, ASA i PA12. Dla tych materiałów użyj zamkniętej komory, zapewnij wentylację pomieszczenia i pozostaw Polar Cooler wyłączony podczas rozgrzewania komory. Polar Cooler ustawiasz z poziomu drukarki lub opcji wysyłania w QIDI Studio. Temperatury innych powierzchni niż fabryczne teksturowane PEI pochodzą z profili bazowych. Zgodność z QIDI Box zależy także od szpuli i toru podawania. Sprawdź [specyfikację QIDI Box](https://qidi3d.com/products/qidi-box) przed użyciem.
 
 Własne profile i dokumentacja są dostępne na licencji [MIT](LICENSE). Archiwa zawierają jedynie własne presety i ich nadpisania. Fabryczne presety QIDI są ładowane z instalacji użytkownika.
