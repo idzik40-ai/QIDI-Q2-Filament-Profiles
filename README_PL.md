@@ -1,6 +1,6 @@
 # Profile filamentów QIDI Q2
 
-[English](README.md) · **Polski**
+[English](README.md#english) · **Polski**
 
 Profile startowe dla **QIDI Q2 i Q2 Combo, dysza 0,4 mm, filament 1,75 mm**. Opracowane na podstawie fabrycznych presetów QIDI Studio V02.07.02.73, z naciskiem na jakość i powtarzalność. Q2 Combo to Q2 z QIDI Box. Q2C ma osobny preset i inną konfigurację grzania komory.
 
