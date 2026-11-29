@@ -16,8 +16,8 @@ Quality-oriented starting profiles for **QIDI Q2 and Q2 Combo, 0.4 mm nozzle, 1.
 | [SUNLU](SUNLU/) | 40 profiles covering PLA, PETG, ABS, ASA, TPU, PP, nylon, PC and support materials | [SUNLU comparison](https://www.sunlu.com/wiki/fdm-performance-comparison) · [Settings and downloads](README_PL.md#rozszerzenie-sunlu) |
 | [Prof. LAB](Prof-LAB/) | 17 profiles for PLA, PETG, ABS+, ASA, TPU and PA12 | [Settings and downloads](README_PL.md#rozszerzenie-prof-lab) |
 | [Spectrum](Spectrum/) | 33 profiles covering The Filament Lite, PLA, PETG, PCTG, ABS, ASA, HIPS, S-Flex and nylon | [Spectrum comparison](https://spectrumfilaments.com/en/material-comparison/) · [Settings and downloads](README_PL.md#rozszerzenie-spectrum) |
-| [ROSA3D](ROSA3D/) | PETG Standard, PETG Standard HS, PCTG, PLA Starter | [TDS](https://rosa3d.pl/wp-content/uploads/2019/11/TDS-PET-G-Standard-EN.pdf) |
-| [Devil Design](Devil-Design/) | PETG, PA12 Natural, PLA, ABS+, ASA, TPU 55D | [Product card](https://devildesign.pl/download/PET-G_-_product_card.pdf) |
+| [ROSA3D](ROSA3D/) | 32 profiles for PLA, PETG, PCTG, ABS, ASA, flexible and soluble-support materials | [Settings and downloads](README_PL.md#rozszerzenie-rosa3d) |
+| [Devil Design](Devil-Design/) | 10 profiles for PLA, PETG, SILK, ABS, ASA, TPU, HIPS and PA12 | [Settings and downloads](README_PL.md#rozszerzenie-devil-design) |
 
 Fiberlogy Easy PETG and ROSA3D PETG Standard specify drying at 60°C for 4 h. Fiberlogy Easy PLA specifies 50°C for 4 h. Easy PLA White uses the manufacturer's 230°C minimum. Easy PLA Aurora is outside the stock nozzle scope because Fiberlogy suggests a 0.5 mm nozzle or larger. Feed TPU 95A from an external spool. See the [QIDI Box compatibility list](https://qidi3d.com/products/qidi-box).
 

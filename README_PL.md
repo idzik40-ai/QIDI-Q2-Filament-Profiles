@@ -205,6 +205,60 @@ Prof. LAB ma 17 profili w bibliotece. Poniżej podano ustawienia 12 nowych pozyc
 - Dla PLA Basic i PLA+ wykorzystano także [TDS PLA](https://c.cdnmp.net/712781591/content/Profesional%20Lab%20TDS_PLA.pdf) i [TDS PLA+](https://rpishop.cz/wp-content/uploads/2025/06/LAB001_4.pdf). Limity przepływu odnoszą się do przykładowej linii 0,45 mm i warstwy 0,20 mm.
 - Dla PA12, PA12+CF15, ASA i PETG CF wykorzystano karty konkretnych produktów. Temperatury komory i przepływ są wartościami startowymi dla Q2. Brakujące wartości statystyczne, takie jak gęstość, dziedziczą profil fabryczny.
 
+## Rozszerzenie ROSA3D
+
+ROSA3D ma 32 profili. Poniżej podano ustawienia 28 nowych pozycji dla teksturowanej PEI. Pierwsza wartość w parze dotyczy pierwszej warstwy. Limit jest ustawieniem startowym w mm³/s.
+
+| Profil | Dysza °C | Stół °C | Komora °C | Limit | Źródło i uwagi |
+| --- | --- | --- | ---: | ---: | --- |
+| [ROSA3D ABS+ Matt](ROSA3D/ROSA3D-ABS%2B-Matt-Q2-0.4.qdsflmt) | 255 / 250 | 100 / 100 | 55 | 8.5 | Suszenie 80°C przez 3–4 h, przy dolnej granicy TDS (80–90°C). [Dane materiału](https://rosa3d.pl/wp-content/uploads/2022/10/TDS-ROSA-ABS-EN.pdf). |
+| [ROSA3D ABS V0 FR](ROSA3D/ROSA3D-ABS-V0-FR-Q2-0.4.qdsflmt) | 250 / 245 | 100 / 95 | 55 | 5.4 | Przepływ 5,4 mm³/s odpowiada ok. 60 mm/s dla linii 0,45 mm i warstwy 0,20 mm. [Dane materiału](https://rosa3d.pl/wp-content/uploads/2022/01/TDS-ROSA3D-ABS-V0-FR-PL.pdf). |
+| [ROSA3D ASA](ROSA3D/ROSA3D-ASA-Q2-0.4.qdsflmt) | 245 / 240 | 100 / 95 | 55 | 8 | [Dane materiału](https://rosa3d.pl/wp-content/uploads/2020/01/TDS-ROSA-ASA-PL.pdf). |
+| [ROSA3D BioCREATE HT](ROSA3D/ROSA3D-BioCREATE-HT-Q2-0.4.qdsflmt) | 245 / 240 | 70 / 65 | 0 | 8.5 | Suszenie 50°C przez 4 h. Bez nawiewu na pierwszych warstwach. [Dane materiału](https://www.rosa3d.pl/biocreate-ht-filament-biodegradowalny-i-odporny-termicznie). |
+| [ROSA3D BioWOOD](ROSA3D/ROSA3D-BioWOOD-Q2-0.4.qdsflmt) | 195 / 190 | 50 / 45 | 0 | 5.5 | Producent dopuszcza dyszę 0,4 mm. [Dane materiału](https://www.rosa3d.pl/biowood-kompostowalny-filament-z-wloknami-drewnianymi). |
+| [ROSA3D PETG CarbonLook](ROSA3D/ROSA3D-PETG-CarbonLook-Q2-0.4.qdsflmt) | 245 / 240 | 75 / 70 | 0 | 9 | Suszenie 60°C przez 4 h. [Dane materiału](https://rosa3d.pl/wp-content/uploads/2020/03/TDS-ROSA-PET-G-CarbonLook-PL.pdf). |
+| [ROSA3D PETG ESD](ROSA3D/ROSA3D-PETG-ESD-Q2-0.4.qdsflmt) | 250 / 245 | 75 / 70 | 0 | 7.5 | Suszenie 60°C przez 4 h. [Dane materiału](https://www.rosa3d.pl/filament-3d-petg-esd-black-05kg-175mm). |
+| [ROSA3D PETG Galaxy HS](ROSA3D/ROSA3D-PETG-Galaxy-HS-Q2-0.4.qdsflmt) | 245 / 240 | 75 / 70 | 0 | 10 | Suszenie 60°C przez 4 h. [Dane materiału](https://www.rosa3d.pl/filament-3d-pet-g-galaxy-hs-black-1kg-175mm). |
+| [ROSA3D PETG HT](ROSA3D/ROSA3D-PETG-HT-Q2-0.4.qdsflmt) | 255 / 250 | 85 / 80 | 0 | 8 | Suszenie 70°C przez 6–8 h przed każdym wydrukiem. [Dane materiału](https://www.rosa3d.pl/filament-3d-refill-pet-g-ht-winter-white-refill-1kg-175mm). |
+| [ROSA3D PETG Structure HS](ROSA3D/ROSA3D-PETG-Structure-HS-Q2-0.4.qdsflmt) | 245 / 240 | 70 / 65 | 0 | 10 | Suszenie 60°C przez 4 h. [Dane materiału](https://smart3d.s2.cdn-upgates.com/n/n691af984348c5-tds-filament-3d-refill-pet-g-structure-hs.pdf). |
+| [ROSA3D PETG True Matt](ROSA3D/ROSA3D-PETG-True-Matt-Q2-0.4.qdsflmt) | 245 / 240 | 75 / 70 | 0 | 8 | Suszenie 60°C przez 4 h. [Dane materiału](https://www.rosa3d.pl/filament-3d-petg-true-matt-winter-white-1kg-175mm). |
+| [ROSA3D PETG V0 FR](ROSA3D/ROSA3D-PETG-V0-FR-Q2-0.4.qdsflmt) | 245 / 240 | 70 / 65 | 0 | 7.5 | Suszenie 60°C przez 4 h. [Dane materiału](https://www.rosa3d.pl/filament-3d-pet-g-v0-fr-black-1kg-175mm). |
+| [ROSA3D PLA CarbonLook](ROSA3D/ROSA3D-PLA-CarbonLook-Q2-0.4.qdsflmt) | 215 / 210 | 60 / 55 | 0 | 8 | Odmiana CarbonLook ma osobny profil od PLA-CF. [Dane materiału](https://download.kamami.pl/p587730-TDS-ROSA-PLA-CarbonLook-PL.pdf). |
+| [ROSA3D PLA Galaxy](ROSA3D/ROSA3D-PLA-Galaxy-Q2-0.4.qdsflmt) | 215 / 210 | 60 / 55 | 0 | 9 | [Dane materiału](https://zadar.pl/userdata/public/assets/karty-filamentow/tds-pla-galaxy-rosa-3d.pdf). |
+| [ROSA3D PLA High Speed](ROSA3D/ROSA3D-PLA-High-Speed-Q2-0.4.qdsflmt) | 210 / 205 | 60 / 55 | 0 | 11 | Dla standardowego tempa z TDS. Suszenie 60°C przez 4 h. [Dane materiału](https://rosa3d.pl/wp-content/uploads/2023/12/TDS-ROSA-PLA-HS-EN.pdf). |
+| [ROSA3D PLA Magic](ROSA3D/ROSA3D-PLA-Magic-Q2-0.4.qdsflmt) | 215 / 210 | 55 / 50 | 0 | 7.5 | Parametry standardowej prędkości z karty wariantu Goblin. [Dane materiału](https://www.rosa3d.pl/filament-3d-refill-pla-magic-goblin-refill-1kg-175mm). |
+| [ROSA3D PLA Pastel](ROSA3D/ROSA3D-PLA-Pastel-Q2-0.4.qdsflmt) | 210 / 205 | 55 / 50 | 0 | 9 | Suszenie 50°C przez 4 h. [Dane materiału](https://rosa3d.pl/wp-content/uploads/2023/03/TDS-ROSA-PLA-Pastel-EN-1.pdf). |
+| [ROSA3D PLA Plus ProSpeed Impact](ROSA3D/ROSA3D-PLA-Plus-ProSpeed-Impact-Q2-0.4.qdsflmt) | 220 / 215 | 60 / 60 | 0 | 10 | [Dane materiału](https://rosa3d.pl/wp-content/uploads/2022/05/TDS-ROSA3D-PLA-Plus-ProSpeed-PL.pdf). |
+| [ROSA3D PLA Rainbow](ROSA3D/ROSA3D-PLA-Rainbow-Q2-0.4.qdsflmt) | 215 / 210 | 55 / 50 | 0 | 8 | Suszenie 50°C przez 4 h. [Dane materiału](https://rosa3d.pl/wp-content/uploads/2021/05/TDS-ROSA-PLA-Rainbow.pdf). |
+| [ROSA3D PLA Silk](ROSA3D/ROSA3D-PLA-Silk-Q2-0.4.qdsflmt) | 215 / 210 | 55 / 50 | 0 | 7.5 | Umiarkowany przepływ pod równomierne wykończenie. [Dane materiału](https://rosa3d.pl/wp-content/uploads/2022/03/TDS-ROSA3D-PLA-SILK-PL.pdf). |
+| [ROSA3D PLA Speed Matt](ROSA3D/ROSA3D-PLA-Speed-Matt-Q2-0.4.qdsflmt) | 230 / 225 | 60 / 55 | 0 | 10 | Suszenie 50°C przez 4 h. Gęstość z zakresu TDS. [Dane materiału](https://smart3d.s2.cdn-upgates.com/s/s68dab5fe95dea-filament-3d-refill-pla-speed-matt-black-1-75mm-1kg.pdf). |
+| [ROSA3D PVA](ROSA3D/ROSA3D-PVA-Q2-0.4.qdsflmt) | 205 / 200 | 60 / 55 | 0 | 3 | Materiał podporowy rozpuszczalny w wodzie. Druk z suchego zasobnika. [Dane materiału](https://rosa3d.pl/wp-content/uploads/2022/03/TDS-ROSA3D-PVA-PL.pdf). |
+| [ROSA3D PVB](ROSA3D/ROSA3D-PVB-Q2-0.4.qdsflmt) | 220 / 215 | 70 / 70 | 0 | 7 | Suszenie 45°C przez 4 h według aktualizacji karty ROSA3D. [Dane materiału](https://download.kamami.pl/p587912-p587731-TDS-ROSA-PVB-PL.pdf). |
+| [ROSA3D R-PCTG](ROSA3D/ROSA3D-R-PCTG-Q2-0.4.qdsflmt) | 255 / 250 | 80 / 75 | 0 | 8 | Suszenie 60°C przez 4 h. TDS zaleca zamkniętą komorę. [Dane materiału](https://filamentia.s22.cdn-upgates.com/0/068c8012f2048f-filament-3d-refill-r-pctg-black.pdf). |
+| [ROSA3D R-PETG Impact](ROSA3D/ROSA3D-R-PETG-Impact-Q2-0.4.qdsflmt) | 250 / 245 | 75 / 70 | 0 | 8.5 | Suszenie 60°C przez 4–6 h. [Dane materiału](https://www.rosa3d.pl/filament-3d-refill-r-pet-g-impact-black-refill-1kg-175mm). |
+| [ROSA3D R-PLA](ROSA3D/ROSA3D-R-PLA-Q2-0.4.qdsflmt) | 215 / 210 | 60 / 55 | 0 | 9 | Suszenie 50°C przez 4 h. [Dane materiału](https://rosa3d.pl/wp-content/uploads/2022/07/TDS-R-PLA-PL-1.pdf). |
+| [ROSA3D ROSA-Flex 85A](ROSA3D/ROSA3D-ROSA-Flex-85A-Q2-0.4.qdsflmt) | 235 / 230 | 50 / 50 | 0 | 2.3 | Suszenie 80°C przez co najmniej 4 h. Podawanie zewnętrzne, z krótkim torem filamentu. [Dane materiału](https://rosa3d.pl/wp-content/uploads/2021/09/TDS-ROSA-Flex-85A-EN-1.pdf). |
+| [ROSA3D ROSA-Flex 96A](ROSA3D/ROSA3D-ROSA-Flex-96A-Q2-0.4.qdsflmt) | 235 / 230 | 55 / 50 | 0 | 4 | Suszenie 80°C przez 4 h. Podawanie zewnętrzne. [Dane materiału](https://rosa3d.pl/wp-content/uploads/2021/03/TDS-ROSA-Flex-96A-PL-3.pdf). |
+
+- **ROSA-Flex 85A i 96A:** TDS podaje 80°C przez odpowiednio co najmniej 4 h i 4 h. Profile są przeznaczone do podawania zewnętrznego.
+- **PA12+15CF, PETG+10CF, PCTG+10CF i PCTG+10GF** wymagają lub mają zalecenie szerszej dyszy niż 0,4 mm. Nie dołączono ich do tej paczki. [PA12+15CF](https://rosa3d.pl/wp-content/uploads/2019/10/TDS-ROSA-PA12-15CF-PL-1.pdf) · [PETG+10CF](https://filamentia.s22.cdn-upgates.com/0/068c7f13785484-filament-3d-pet-g-10cf-1kg.pdf) · [PCTG+10CF](https://www.rosa3d.pl/filament-3d-pctg-plus-10cf-black-03kg-175mm) · [PCTG+10GF](https://www.rosa3d.pl/filament-3d-pctg-plus-10gf-black-03kg-175mm).
+- Dla **PC+PTFE** producent rekomenduje suszenie 110°C przez co najmniej 3 h. Tego materiału nie włączono do partii opracowanej z uwzględnieniem suszenia przy 80°C. [TDS PC+PTFE](https://rosa3d.pl/wp-content/uploads/2022/04/TDS-ROSA3D-PCPTFE-PL.pdf).
+- Warianty **PLA LW Aero** i **TPU Flex LW** pozostają do osobnego opracowania. Są to materiały aktywnie spieniane i wymagają powiązania temperatury z przepływem oraz oczekiwaną gęstością. [Katalog ROSA3D](https://www.rosa3d.pl/files/eabda58e-fd49-4426-8955-f184cb59e8a5).
+
+## Rozszerzenie Devil Design
+
+Devil Design ma 10 profili. Poniżej podano ustawienia 4 nowych pozycji dla teksturowanej PEI. Pierwsza wartość w parze dotyczy pierwszej warstwy. Limit jest ustawieniem startowym w mm³/s.
+
+| Profil | Dysza °C | Stół °C | Komora °C | Limit | Źródło i uwagi |
+| --- | --- | --- | ---: | ---: | --- |
+| [Devil Design ABS-T](Devil-Design/Devil-Design-ABS-T-Q2-0.4.qdsflmt) | 240 / 235 | 100 / 95 | 50 | 7 | Nawiew modelu wyłączony zgodnie z kartą produktu. [Dane materiału](https://devildesign.com/download/ABS-T_-_product_card.pdf). |
+| [Devil Design HIPS](Devil-Design/Devil-Design-HIPS-Q2-0.4.qdsflmt) | 240 / 235 | 100 / 95 | 45 | 7 | Nawiew modelu wyłączony zgodnie z kartą produktu. [Dane materiału](https://devildesign.com/download/HIPS_-_product_card.pdf). |
+| [Devil Design SILK DUAL](Devil-Design/Devil-Design-SILK-DUAL-Q2-0.4.qdsflmt) | 235 / 230 | 60 / 55 | 0 | 7 | Dla dwukolorowej żyłki współwytłaczanej. Karta opisuje chłodzenie jako opcjonalne. [Dane materiału](https://devildesign.com/download/SILK_DUAL_-_product_card.pdf). |
+| [Devil Design SILK](Devil-Design/Devil-Design-SILK-Q2-0.4.qdsflmt) | 235 / 230 | 60 / 55 | 0 | 7.5 | Blend PLA i PET-G. Spokojny przepływ dla równomiernego połysku. [Dane materiału](https://devildesign.com/download/SILK_-_product_card.pdf). |
+
+- **PA12 Natural** jest już w zestawie i obejmuje szpulę SOLO 0,33 kg. [Karta PA12 Devil Design](https://devildesign.com/download/PA12_-_product_card.pdf) nie określa temperatury ani czasu suszenia, więc nie wpisano cyklu 80°C do tego profilu.
+- **ABS-T** pochodzi z karty producenta. Dostępność tej linii zależy od rynku. [Karta ABS-T](https://devildesign.com/download/ABS-T_-_product_card.pdf).
+
 ## Weryfikacja i kalibracja
 
 Sprawdzono strukturę archiwów, ścieżki w manifestach, unikalność nazw i identyfikatorów oraz dziedziczenie ustawień z fabrycznych profili Q2. Porównano temperatury z dokumentacją materiałów. Profile nie przeszły testu importu w aplikacji ani fizycznego wydruku. Flow Ratio, Pressure Advance i retrakcja są wartościami odziedziczonymi z baz QIDI. Limity przepływu są zachowawczymi wartościami startowymi do indywidualnej kalibracji.
