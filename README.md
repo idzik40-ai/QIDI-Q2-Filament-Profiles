@@ -1,6 +1,42 @@
-# QIDI Q2 filament profiles
+# QIDI Q2 Filament Profiles
 
-**English** · [Polski](README_PL.md)
+[Polski](#polski) · [English](#english) · [Pełna dokumentacja i tabele ustawień](README_PL.md#q2-starting-settings-pl)
+
+## Polski
+
+Profile startowe dla **QIDI Q2 i Q2 Combo, dysza 0,4 mm, filament 1,75 mm**. Opracowane na podstawie fabrycznych presetów QIDI Studio V02.07.02.73, z naciskiem na jakość i powtarzalność. Q2 Combo to Q2 z QIDI Box. Q2C ma osobny preset i inną konfigurację grzania komory.
+
+> [!IMPORTANT]
+> Profile zostały wygenerowane przez AI i są udostępniane w dobrej wierze jako ustawienia startowe. Korzystasz z nich na własne ryzyko. W zakresie dopuszczalnym przez obowiązujące prawo właściciel konta GitHub `idzik40-ai` nie ponosi odpowiedzialności za szkody powstałe w wyniku korzystania z tych profili.
+
+Biblioteka obejmuje **161 profili sześciu producentów**.
+
+### Import profili
+
+1. Pobierz plik `.qdsflmt` z katalogu producenta. Na GitHub kliknij **Download raw file**.
+2. W QIDI Studio aktywuj drukarkę **Q2 0.4 nozzle**. Wybierz **File → Import → Import Configs** i wskaż plik.
+3. Wybierz zaimportowany filament i fabryczną płytę teksturowaną PEI. Jeśli używasz QIDI Box, sprawdź przypisanie fizycznego slotu przed wysłaniem wydruku.
+
+### Producenci
+
+| Producent | Profile | Dokumentacja materiałów |
+| --- | --- | --- |
+| [Fiberlogy](Fiberlogy/) | 29 profili dla PLA, PETG, PCTG, ABS, ASA, PA oraz materiałów elastycznych i rozpuszczalnych materiałów podporowych | [Ustawienia i pliki](README_PL.md#rozszerzenie-fiberlogy) |
+| [SUNLU](SUNLU/) | 40 profili dla PLA, PETG, ABS, ASA, TPU, PP, nylonu, PC i materiałów podporowych | [Porównanie SUNLU](https://www.sunlu.com/wiki/fdm-performance-comparison) · [Ustawienia i pliki](README_PL.md#rozszerzenie-sunlu) |
+| [Prof. LAB](Prof-LAB/) | 17 profili dla PLA, PETG, ABS+, ASA, TPU i PA12 | [Ustawienia i pliki](README_PL.md#rozszerzenie-prof-lab) |
+| [Spectrum](Spectrum/) | 33 profile dla The Filament Lite, PLA, PETG, PCTG, ABS, ASA, HIPS, S-Flex i nylonu | [Porównanie Spectrum](https://spectrumfilaments.com/en/material-comparison/) · [Ustawienia i pliki](README_PL.md#rozszerzenie-spectrum) |
+| [ROSA3D](ROSA3D/) | 32 profile dla PLA, PETG, PCTG, ABS, ASA oraz materiałów elastycznych i rozpuszczalnych materiałów podporowych | [Ustawienia i pliki](README_PL.md#rozszerzenie-rosa3d) |
+| [Devil Design](Devil-Design/) | 10 profili dla PLA, PETG, SILK, ABS, ASA, TPU, HIPS i PA12 | [Ustawienia i pliki](README_PL.md#rozszerzenie-devil-design) |
+
+Fiberlogy Easy PETG i ROSA3D PETG Standard suszy się w 60°C przez 4 h zgodnie z dokumentacją materiałów. Dla Fiberlogy Easy PLA producent zaleca 50°C przez 4 h. Profil Easy PLA White wykorzystuje zalecane minimum 230°C. Dla Easy PLA Aurora producent zaleca dyszę 0,5 mm lub większą. TPU 95A podawaj ze szpuli zewnętrznej. [Zgodność materiałów z QIDI Box](https://qidi3d.com/products/qidi-box)
+
+Sprawdzono integralność archiwów, dziedziczenie ustawień i zgodność z dokumentacją materiałów. Import w QIDI Studio oraz fizyczne wydruki pozostają niezweryfikowane. Flow Ratio, Pressure Advance i retrakcja dziedziczą wartości fabryczne QIDI. Limity przepływu to wartości startowe do kalibracji.
+
+Profile Fiberlogy PA12 z CF lub GF wymagają dyszy odpornej na ścieranie i suchego zasobnika zewnętrznego. PA12 podawaj z suchej szpuli zewnętrznej i użyj kleju do nylonu na teksturowanej płycie PEI. Polar Cooler ustawiasz z poziomu drukarki lub opcji wysyłania w QIDI Studio. Temperatury stołu sprawdzono dla fabrycznej płyty teksturowanej PEI. [Tabela ustawień startowych](README_PL.md#q2-starting-settings-pl)
+
+Profile i dokumentacja są dostępne na licencji [MIT](LICENSE). Archiwa odwołują się do fabrycznych presetów z lokalnej instalacji QIDI Studio.
+
+## English
 
 Quality-oriented starting profiles for **QIDI Q2 and Q2 Combo, 0.4 mm nozzle, 1.75 mm filament**. Based on the factory presets supplied with QIDI Studio V02.07.02.73. Q2 Combo uses the Q2 preset. Q2C is a separate machine preset.
 
@@ -9,13 +45,13 @@ Quality-oriented starting profiles for **QIDI Q2 and Q2 Combo, 0.4 mm nozzle, 1.
 
 The library contains **161 profiles from six manufacturers**.
 
-## Import
+### Import
 
 1. Download the binary `.qdsflmt` from a manufacturer directory using GitHub's **Download raw file**.
 2. Enable **Q2 0.4 nozzle** in QIDI Studio, then choose **File → Import → Import Configs**.
 3. Select the imported filament and the stock textured PEI plate. If using QIDI Box, verify the physical slot mapping before sending the print.
 
-## Manufacturers
+### Manufacturers
 
 | Manufacturer | Profiles | Material documentation |
 | --- | --- | --- |
