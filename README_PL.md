@@ -65,6 +65,54 @@ Temperatury dotyczą fabrycznej teksturowanej PEI. Komora z wartością 0 oznacz
 
 Fiberlogy PA12+CF15 i PA12+GF15 wymagają dyszy odpornej na ścieranie. Profile są przypisane do Q2 z dyszą 0,4 mm i zakładają dyszę z hartowanej stali lub wkładkę odporną na ścieranie. Użyj kleju do poliamidu na PEI i podawaj filament z suchego zewnętrznego zasobnika. Osobną wartość dla CF15 podaje [TDS producenta](https://fiberlogy.com/wp-content/uploads/2021/12/FIBERLOGY_NYLON_PA12CF15_TDS.pdf). Zalecany przez Fiberlogy cykl 80°C przez 4 h wykracza poza zakres suszarki do 75°C. [Wymagania dotyczące dyszy](https://fiberlogy.com/faq/jakiej-dyszy-uzywac-do-filamentow-wzmacnianych-wloknem/).
 
+## Rozszerzenie SUNLU
+
+SUNLU ma 40 profili w bibliotece. Poniższa tabela obejmuje 33 dodane pozycje. Temperatury stołu dotyczą wybranej w QIDI Studio płyty teksturowanej PEI. Przy materiałach wymagających warstwy adhezyjnej należy użyć odpowiedniego środka na płycie. Pierwsza wartość w parze dotyczy pierwszej warstwy. Limit przepływu to wartość początkowa, nie limit prędkości ścieżki. [Dane producenta](https://www.sunlu.com/wiki/fdm-performance-comparison).
+
+| Profil SUNLU | Dysza °C | Stół °C | Komora °C | Limit mm³/s | Suszenie według SUNLU |
+| --- | --- | --- | ---: | ---: | --- |
+| [ABS-FR](SUNLU/SUNLU-ABS-FR-Q2-0.4.qdsflmt) | 250 / 247 | 90 / 90 | 50 | 8 | 80°C / 2–4 h |
+| [ABS-GF](SUNLU/SUNLU-ABS-GF-Q2-0.4.qdsflmt) | 270 / 265 | 100 / 95 | 55 | 8 | 80°C / 2–4 h |
+| [Easy PA](SUNLU/SUNLU-Easy-PA-Q2-0.4.qdsflmt) | 265 / 260 | 50 / 50 | 40 | 4 | 80-110°C / 4–12 h |
+| [High Speed ABS](SUNLU/SUNLU-High-Speed-ABS-Q2-0.4.qdsflmt) | 270 / 265 | 100 / 100 | 55 | 13 | 75–85°C / 6–8 h |
+| [High Speed Marble PLA](SUNLU/SUNLU-High-Speed-Marble-PLA-Q2-0.4.qdsflmt) | 220 / 215 | 60 / 55 | 0 | 10 | 50–55°C / 6–8 h |
+| [High Speed Matte PETG](SUNLU/SUNLU-High-Speed-Matte-PETG-Q2-0.4.qdsflmt) | 250 / 245 | 80 / 75 | 0 | 11 | 60-65°C / 6–8 h |
+| [High Speed Matte PLA](SUNLU/SUNLU-High-Speed-Matte-PLA-Q2-0.4.qdsflmt) | 220 / 215 | 60 / 55 | 0 | 10 | 50–55°C / 6–8 h |
+| [High Speed PLA+ 2.0](SUNLU/SUNLU-High-Speed-PLA%2B-2.0-Q2-0.4.qdsflmt) | 215 / 215 | 60 / 55 | 0 | 13 | 50–55°C / 6–8 h |
+| [High Speed PLA+](SUNLU/SUNLU-High-Speed-PLA%2B-Q2-0.4.qdsflmt) | 225 / 220 | 60 / 55 | 0 | 12 | 50–55°C / 6–8 h |
+| [High Speed PLA](SUNLU/SUNLU-High-Speed-PLA-Q2-0.4.qdsflmt) | 220 / 215 | 60 / 55 | 0 | 12 | 50–55°C / 6–8 h |
+| [LW-PLA](SUNLU/SUNLU-LW-PLA-Q2-0.4.qdsflmt) | 200 / 195 | 60 / 55 | 0 | 6 | 50–55°C / 6–8 h |
+| [PA12-CF](SUNLU/SUNLU-PA12-CF-Q2-0.4.qdsflmt) | 275 / 270 | 70 / 65 | 45 | 5 | 80-110°C / 8–12 h |
+| [PA6-CF](SUNLU/SUNLU-PA6-CF-Q2-0.4.qdsflmt) | 285 / 280 | 70 / 65 | 50 | 5 | 80-110°C / 6–12 h |
+| [PA6-GF](SUNLU/SUNLU-PA6-GF-Q2-0.4.qdsflmt) | 280 / 275 | 70 / 65 | 50 | 5 | 80-110°C / 8–12 h |
+| [PC-ABS](SUNLU/SUNLU-PC-ABS-Q2-0.4.qdsflmt) | 275 / 270 | 105 / 100 | 55 | 8 | 70-80°C / 6–8 h |
+| [PC](SUNLU/SUNLU-PC-Q2-0.4.qdsflmt) | 275 / 270 | 110 / 105 | 60 | 7 | 70-80°C / 6–8 h |
+| [PETG-CF](SUNLU/SUNLU-PETG-CF-Q2-0.4.qdsflmt) | 250 / 245 | 70 / 65 | 0 | 7 | 60–70°C / 6–8 h |
+| [PLA+](SUNLU/SUNLU-PLA%2B-Q2-0.4.qdsflmt) | 215 / 215 | 60 / 55 | 0 | 9 | 50–55°C / 6–8 h |
+| [PLA-CF](SUNLU/SUNLU-PLA-CF-Q2-0.4.qdsflmt) | 225 / 222 | 60 / 55 | 0 | 8 | 50°C / 6–8 h |
+| [PLA Classic](SUNLU/SUNLU-PLA-Classic-Q2-0.4.qdsflmt) | 215 / 210 | 60 / 55 | 0 | 10 | 50–55°C / 6–8 h |
+| [PLA Glow in the Dark](SUNLU/SUNLU-PLA-Glow-in-the-Dark-Q2-0.4.qdsflmt) | 215 / 210 | 60 / 55 | 0 | 8 | 50–55°C / 6–8 h |
+| [PLA Lite](SUNLU/SUNLU-PLA-Lite-Q2-0.4.qdsflmt) | 210 / 205 | 55 / 55 | 0 | 9 | 50–55°C / 6–8 h |
+| [PLA Matte](SUNLU/SUNLU-PLA-Matte-Q2-0.4.qdsflmt) | 215 / 212 | 60 / 55 | 0 | 9 | 50–55°C / 6–8 h |
+| [PLA](SUNLU/SUNLU-PLA-Q2-0.4.qdsflmt) | 210 / 208 | 60 / 55 | 0 | 9 | 50–55°C / 6–8 h |
+| [PLA Wood](SUNLU/SUNLU-PLA-Wood-Q2-0.4.qdsflmt) | 215 / 210 | 60 / 55 | 0 | 7 | 50–55°C / 6–8 h |
+| [PP Pro 2.0](SUNLU/SUNLU-PP-Pro-2.0-Q2-0.4.qdsflmt) | 250 / 245 | 40 / 40 | 0 | 5 | 50–80°C / 2–4 h |
+| [PP](SUNLU/SUNLU-PP-Q2-0.4.qdsflmt) | 225 / 220 | 60 / 55 | 0 | 2.6 | 50–80°C / 2–4 h |
+| [PVA](SUNLU/SUNLU-PVA-Q2-0.4.qdsflmt) | 210 / 205 | 60 / 55 | 0 | 3 | 75–85°C / 8–12 h |
+| [PVB](SUNLU/SUNLU-PVB-Q2-0.4.qdsflmt) | 210 / 210 | 60 / 55 | 0 | 7 | 50°C / 1–2 h |
+| [Silk PLA+ 2.0](SUNLU/SUNLU-Silk-PLA%2B-2.0-Q2-0.4.qdsflmt) | 220 / 215 | 60 / 55 | 0 | 7.5 | 55°C / 6–8 h |
+| [Silk PLA+](SUNLU/SUNLU-Silk-PLA%2B-Q2-0.4.qdsflmt) | 225 / 220 | 60 / 55 | 0 | 7 | 50–55°C / 6–8 h |
+| [Silk TPU](SUNLU/SUNLU-Silk-TPU-Q2-0.4.qdsflmt) | 235 / 230 | 65 / 60 | 0 | 4 | 50°C / 6–8 h |
+| [TPU 90A](SUNLU/SUNLU-TPU-90A-Q2-0.4.qdsflmt) | 230 / 230 | 50 / 50 | 0 | 3 | 60-70°C / 6–8 h |
+
+- **PP i PP Pro 2.0.** Użyj powierzchni lub warstwy adhezyjnej przeznaczonej do PP. Dla zwykłego PP ogranicz też prędkość w ustawieniach procesu do 30 mm/s.
+- **TPU 90A i Silk TPU.** Podawaj z zewnętrznej szpuli. Dla TPU 90A ustaw do 40 mm/s w procesie.
+- **PVA.** Profil oznaczono jako materiał rozpuszczalny i podporowy. Użyj go jako filamentu podpór lub interfejsu podpór i dopasuj materiał główny oraz temperaturę stołu. Wymaga suchego toru podawania.
+- **Easy PA, PA6-CF, PA6-GF i PA12-CF.** Podawaj z suchego zewnętrznego zasobnika. Dla PA6-CF i PA6-GF przyjęto nowsze wartości stołu z tabeli SUNLU, które różnią się od 30–50°C w katalogu ze stycznia 2026. Temperatury komory są punktami startowymi dla Q2.
+- **CF, GF i PLA Glow.** Użyj dyszy odpornej na ścieranie. PLA Wood ma wypełniacz i przy dyszy 0,4 mm wymaga obserwowania przepływu.
+- **PLA+, PLA+ 2.0 oraz High Speed PLA+ 2.0.** Pliki są przypisane do osobnych nazw handlowych. Zwykłe PLA+ i PLA+ 2.0 mają identyczne parametry druku w tabeli SUNLU.
+- **Pominięte.** PEEK wymaga 390–420°C, podczas gdy Q2 ma limit 370°C. PCL drukuje się w 75–85°C, a standardowego trybu podawania i druku Q2 w tym zakresie nie potwierdzono.
+
 ## Weryfikacja i kalibracja
 
 Sprawdzono strukturę archiwów, ścieżki w manifestach, unikalność nazw i identyfikatorów oraz dziedziczenie ustawień z fabrycznych profili Q2. Porównano temperatury z dokumentacją materiałów. Profile nie przeszły testu importu w aplikacji ani fizycznego wydruku. Flow Ratio, Pressure Advance i retrakcja są wartościami odziedziczonymi z baz QIDI. Limity przepływu są zachowawczymi wartościami startowymi do indywidualnej kalibracji.
