@@ -34,10 +34,41 @@ Temperatury w °C. Pierwsza wartość oznacza pierwszą warstwę. Limit to ustaw
 
 Dla PA12 użyj na teksturowanej PEI warstwy kleju do poliamidu. 45°C w komorze oraz 4 mm³/s to ustawienia startowe dla Q2. Profile PA12 dziedziczą ustawienia ekstrudowania z QIDI UltraPA, zmieniają typ na `PA` i wyłączają grzanie QIDI Box. Devil Design zaleca suszenie PA12 bez podania temperatury i czasu na karcie produktu. Dla Prof. LAB PETG Black pozostawiono retrakcję QIDI, ponieważ karta rodziny PETG podaje 7 mm bez wskazania konstrukcji ekstrudera.
 
+## Dodatkowe materiały
+
+Temperatury dotyczą fabrycznej teksturowanej PEI. Komora z wartością 0 oznacza brak aktywnego grzania. Limit jest ustawieniem startowym w mm³/s.
+
+| Profil | Dysza °C | Stół °C | Komora °C | Limit | Źródło i uwagi |
+| --- | --- | --- | ---: | ---: | --- |
+| [Devil Design ABS+](Devil-Design/Devil-Design-ABS%2B-Q2-0.4.qdsflmt) | 240 | 100 / 95 | 50 | 7 | Nawiew modelu wyłączony. [Dane materiału](https://devildesign.com/download/ABS%2B_-_product_card.pdf). |
+| [Devil Design ASA](Devil-Design/Devil-Design-ASA-Q2-0.4.qdsflmt) | 240 / 235 | 100 / 95 | 55 | 7 | Nawiew modelu wyłączony. [Dane materiału](https://devildesign.com/download/ASA_-_product_card.pdf). |
+| [Devil Design PLA](Devil-Design/Devil-Design-PLA-Q2-0.4.qdsflmt) | 215 / 210 | 60 / 55 | 0 | 10 | Nawiew modelu z bazy Q2 po pierwszych warstwach. [Dane materiału](https://devildesign.com/download/PLA_-_product_card.pdf). |
+| [Devil Design TPU 55D](Devil-Design/Devil-Design-TPU-55D-Q2-0.4.qdsflmt) | 225 / 220 | 50 | 0 | 4 | Zewnętrzna szpula i spokojne tempo. [Dane materiału](https://devildesign.com/download/TPU_-_product_card.pdf). |
+| [Fiberlogy Easy ABS](Fiberlogy/Fiberlogy-Easy-ABS-Q2-0.4.qdsflmt) | 250 / 245 | 100 | 45 | 9 | Suszenie 60°C / 4 h. [Dane materiału](https://fiberlogy.com/filamenty/abs/easy-abs/). |
+| [Fiberlogy FiberFlex 40D](Fiberlogy/Fiberlogy-FiberFlex-40D-Q2-0.4.qdsflmt) | 215 | 70 | 0 | 3.5 | Suszenie 60°C / 4 h. Zewnętrzna szpula, klej na PEI. Jeżeli linie są węższe, w procesie ogranicz prędkość do poniżej 45 mm/s. [Dane materiału](https://fiberlogy.com/filamenty/flex/fiberflex-40d/). |
+| [Fiberlogy Nylon PA12+CF15](Fiberlogy/Fiberlogy-Nylon-PA12%2BCF15-Q2-0.4.qdsflmt) | 265 | 100 | 45 | 5 | 100°C według zakresu TDS dla CF15, aktualna karta produktu podaje 110°C. Suszenie 80°C / 4 h. [Dane materiału](https://fiberlogy.com/en/filaments/nylon-en/nylon-pa12cf-en/). |
+| [Fiberlogy Nylon PA12+GF15](Fiberlogy/Fiberlogy-Nylon-PA12%2BGF15-Q2-0.4.qdsflmt) | 265 | 110 | 45 | 4.5 | 110°C według karty produktu. Suszenie 80°C / 4 h. [Dane materiału](https://fiberlogy.com/product/filament-nylon-pa12gf/). |
+| [Fiberlogy PCTG](Fiberlogy/Fiberlogy-PCTG-Q2-0.4.qdsflmt) | 260 / 255 | 90 | 0 | 8 | Suszenie 60°C / 4 h. [Dane materiału](https://fiberlogy.com/product/filament-pctg/). |
+| [Prof. LAB ABS+ Black](Prof-LAB/Prof.-LAB-ABS%2B-Black-Q2-0.4.qdsflmt) | 250 / 245 | 100 / 95 | 50 | 8 | Wariant czarny ABS+. [Dane materiału](https://professionallab.cz/en/products/prof-lab-abs-black-1-kg). |
+| [Prof. LAB PETG Matte Black](Prof-LAB/Prof.-LAB-PETG-Matte-Black-Q2-0.4.qdsflmt) | 240 / 235 | 95 | 0 | 7 | Wariant Matte Black, EAN 5903707923977. 95°C to dolna granica zalecenia dla tego produktu. [Dane materiału](https://www.professionallab.cz/en/products/professional-lab-petg-matte-black-1kg). |
+| [Prof. LAB PLA Matte](Prof-LAB/Prof.-LAB-PLA-Matte-Q2-0.4.qdsflmt) | 215 / 210 | 55 | 0 | 8 | Wariant matowy. [Dane materiału](https://www.professionallab.cz/en/products/prof-lab-pla-matte-black-1-kg). |
+| [ROSA3D PCTG](ROSA3D/ROSA3D-PCTG-Q2-0.4.qdsflmt) | 255 / 250 | 80 / 75 | 0 | 9 | Suszenie 60°C / 4 h. [Dane materiału](https://rosa3d.pl/wp-content/uploads/2023/09/TDS-PCTG-EN-1.pdf). |
+| [ROSA3D PETG Standard HS](ROSA3D/ROSA3D-PETG-Standard-HS-Q2-0.4.qdsflmt) | 245 / 240 | 75 | 0 | 12 | 12 mm³/s jako punkt wyjścia dla jakości. Osobna odmiana HS. [Dane materiału](https://www.rosa3d.pl/filament/pet-g/pet-g-standard-hs). |
+| [ROSA3D PLA Starter](ROSA3D/ROSA3D-PLA-Starter-Q2-0.4.qdsflmt) | 215 / 210 | 60 / 55 | 0 | 10 | Nawiew 70–100% po pierwszych warstwach. [Dane materiału](https://rosa3d.pl/wp-content/uploads/2023/11/TDS-ROSA3D-PLA-Starter-EN_v11.2023.pdf). |
+| [SUNLU ASA](SUNLU/SUNLU-ASA-Q2-0.4.qdsflmt) | 260 / 255 | 100 / 95 | 55 | 9 | Temperatury dyszy w przedziale producenta dla niższych prędkości. [Dane materiału](https://www.sunlu.com/products/asa-uv-resistant-filament). |
+| [SUNLU PLA Meta](SUNLU/SUNLU-PLA-Meta-Q2-0.4.qdsflmt) | 200 / 195 | 55 | 0 | 9 | TDS podaje suszenie przy 50°C. [Dane materiału](https://media.sunlu.com/prod/20260330/2bb3a5ff-6427-4a96-9bad-636abcd2c883.pdf). |
+| [SUNLU TPU 95A](SUNLU/SUNLU-TPU-95A-Q2-0.4.qdsflmt) | 210 | 55 | 0 | 4 | Zewnętrzna szpula. TDS podaje suszenie przy 50–60°C. [Dane materiału](https://www.sunlu.com/products/267). |
+| [Spectrum ABS GP450](Spectrum/Spectrum-ABS-GP450-Q2-0.4.qdsflmt) | 250 / 245 | 100 | 50 | 10 | Nawiew modelu do 20%, nawisy do 25%. [Dane materiału](https://spectrumfilaments.com/wp-content/uploads/2021/09/en_tds_spectrum_abs_gp450.pdf). |
+| [Spectrum ASA 275](Spectrum/Spectrum-ASA-275-Q2-0.4.qdsflmt) | 235 / 230 | 60 | 0 | 9 | 60°C to wspólna wartość tabeli online i katalogu producenta. Zamknięta komora dla większych wydruków, bez aktywnego grzania. [Dane materiału](https://spectrumfilaments.com/porownanie-materialow/). |
+| [Spectrum PLA Premium](Spectrum/Spectrum-PLA-Premium-Q2-0.4.qdsflmt) | 210 / 205 | 45 | 0 | 9 | 45°C na PEI, górna granica z tabeli producenta. [Dane materiału](https://spectrumfilaments.com/wp-content/uploads/2024/11/spectrum-portfolio-2025-en.pdf). |
+| [Spectrum PLA Tough](Spectrum/Spectrum-PLA-Tough-Q2-0.4.qdsflmt) | 220 / 215 | 45 | 0 | 9 | 45°C na PEI, górna granica TDS. [Dane materiału](https://www.spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_pla_tough.pdf). |
+
+Fiberlogy PA12+CF15 i PA12+GF15 wymagają dyszy odpornej na ścieranie. Profile są przypisane do Q2 z dyszą 0,4 mm i zakładają dyszę z hartowanej stali lub wkładkę odporną na ścieranie. Użyj kleju do poliamidu na PEI i podawaj filament z suchego zewnętrznego zasobnika. Osobną wartość dla CF15 podaje [TDS producenta](https://fiberlogy.com/wp-content/uploads/2021/12/FIBERLOGY_NYLON_PA12CF15_TDS.pdf). Zalecany przez Fiberlogy cykl 80°C przez 4 h wykracza poza zakres suszarki do 75°C. [Wymagania dotyczące dyszy](https://fiberlogy.com/faq/jakiej-dyszy-uzywac-do-filamentow-wzmacnianych-wloknem/).
+
 ## Weryfikacja i kalibracja
 
 Sprawdzono strukturę archiwów, ścieżki w manifestach, unikalność nazw i identyfikatorów oraz dziedziczenie ustawień z fabrycznych profili Q2. Porównano temperatury z dokumentacją materiałów. Profile nie przeszły testu importu w aplikacji ani fizycznego wydruku. Flow Ratio, Pressure Advance i retrakcja są wartościami odziedziczonymi z baz QIDI. Limity przepływu są zachowawczymi wartościami startowymi do indywidualnej kalibracji.
 
-Grzanie komory jest aktywne w profilach ABS, ASA i PA12. Dla tych materiałów użyj zamkniętej komory, zapewnij wentylację pomieszczenia i pozostaw Polar Cooler wyłączony podczas rozgrzewania komory. Polar Cooler ustawiasz z poziomu drukarki lub opcji wysyłania w QIDI Studio. Temperatury innych powierzchni niż fabryczne teksturowane PEI pochodzą z profili bazowych. Zgodność z QIDI Box zależy także od szpuli i toru podawania. Sprawdź [specyfikację QIDI Box](https://qidi3d.com/products/qidi-box) przed użyciem.
+Ustawienie grzania komory zależy od materiału. Wartości dla poszczególnych profili są w tabelach. Dla tych materiałów użyj zamkniętej komory, zapewnij wentylację pomieszczenia i pozostaw Polar Cooler wyłączony podczas rozgrzewania komory. Polar Cooler ustawiasz z poziomu drukarki lub opcji wysyłania w QIDI Studio. Temperatury innych powierzchni niż fabryczne teksturowane PEI pochodzą z profili bazowych. Zgodność z QIDI Box zależy także od szpuli i toru podawania. Sprawdź [specyfikację QIDI Box](https://qidi3d.com/products/qidi-box) przed użyciem.
 
 Własne profile i dokumentacja są dostępne na licencji [MIT](LICENSE). Archiwa zawierają jedynie własne presety i ich nadpisania. Fabryczne presety QIDI są ładowane z instalacji użytkownika.
